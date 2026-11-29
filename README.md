@@ -1,1 +1,1 @@
-# all-in-ai
+拥抱AI, ALL IN AI!
